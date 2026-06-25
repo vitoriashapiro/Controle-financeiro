@@ -1,0 +1,6 @@
+{
+  "name": "Planner de Finanças Pessoais",
+  "description": "Um aplicativo de controle financeiro pessoal moderno, elegante e extremamente fofo com design de planner, trilha sonora relaxante e personagem interativa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
